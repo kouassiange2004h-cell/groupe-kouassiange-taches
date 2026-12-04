@@ -21,3 +21,4 @@ champ.value = "";
 mettreAJourCompteur();
 }
 bouton.addEventListener("click", ajouterTache);
+// fin du projet
